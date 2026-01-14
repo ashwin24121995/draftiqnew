@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play 1Stake Slot Machine - Premium 5-reel, 20-payline Social Casino Game on Draft IQ Play">
+    <title>1Stake Slot Machine - Draft IQ Play | Social Casino Gaming</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.webp">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        .game-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .game-header {
+            background: var(--white);
+            padding: 1.5rem;
+            border-bottom: 2px solid var(--primary-green);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .game-header h1 {
+            margin: 0;
+            font-size: 1.75rem;
+            color: var(--dark-gray);
+        }
+
+        .game-header p {
+            margin: 0.25rem 0 0 0;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .back-btn {
+            background: var(--primary-green);
+            color: var(--white);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: var(--primary-green-dark);
+            transform: translateX(-5px);
+        }
+
+        .game-iframe-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 900px;
+            height: 750px;
+            border: 2px solid var(--primary-green);
+            border-radius: 1rem;
+            background: var(--white);
+        }
+
+        footer {
+            margin-top: auto;
+        }
+
+        @media (max-width: 768px) {
+            .game-header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1rem;
+            }
+
+            .game-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .back-btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            iframe {
+                height: 600px;
+            }
+
+            .game-iframe-container {
+                padding: 0.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .game-header {
+                padding: 0.75rem;
+            }
+
+            .game-header h1 {
+                font-size: 1.25rem;
+            }
+
+            .game-header p {
+                font-size: 0.8rem;
+            }
+
+            iframe {
+                height: 500px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Disclaimer Ticker -->
+    <div class="disclaimer-ticker">
+        <div class="ticker-content">
+            <span class="ticker-item">
+                <span class="ticker-icon">⚠️</span>
+                <span>This Website is only for users 18+ | Social Casino Games - No Real Money | No Winning | Learn, Practice and Enjoy</span>
+            </span>
+            <span class="ticker-item">
+                <span class="ticker-icon">⚠️</span>
+                <span>This Website is only for users 18+ | Social Casino Games - No Real Money | No Winning | Learn, Practice and Enjoy</span>
+            </span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/logo-new.webp" alt="Draft IQ Play Logo" style="height: 67.5px; width: auto;">
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#how-to-play">How to Play</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Game Content -->
+    <div class="game-content">
+        <div class="container">
+            <!-- Game Header -->
+            <div class="game-header">
+                <div>
+                    <h1>🎰 1Stake Slot Machine</h1>
+                    <p>Premium 5-reel, 20-payline Social Casino Game with Wild & Scatter Symbols</p>
+                </div>
+                <a href="games.html" class="back-btn">← Back to Games</a>
+            </div>
+        </div>
+
+        <!-- Game Container with iframe -->
+        <div class="game-iframe-container">
+            <iframe src="games/1stake-slot/index.html" title="1Stake Slot Machine Game"></iframe>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Important Disclaimer Box -->
+            <div style="padding: 0.75rem 1rem; background-color: #dc2626; border-radius: 8px; color: #000000; font-weight: 600; text-align: center; margin-bottom: 2rem;">
+                <strong>⚠️ Important:</strong> This platform is for users 18+ only. All games are social casino games with no real money involved. No winnings, no gambling - entertainment only.
+            </div>
+
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="margin-bottom: 1rem;">
+                        <img src="images/logo-new.webp" alt="Draft IQ Play Logo" style="height: 67.5px; width: auto;">
+                    </div>
+                    <h3 style="color: var(--white);">Draft IQ Play</h3>
+                    <p>Your premier destination for Social Casino Games entertainment. Play responsibly, enjoy freely.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#how-to-play">How to Play</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="pages/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="pages/terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="pages/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company Information</h4>
+                    <ul class="company-info">
+                        <li><strong>CIN:</strong> U36999DL2018PTC339812</li>
+                        <li><strong>PAN:</strong> AADCL7173R</li>
+                        <li><strong>GST:</strong> 07AADCL7173R1ZR</li>
+                        <li style="margin-top: 0.5rem;"><strong>Address:</strong><br>B-11, Shankar Garden, Vikas Puri<br>New Delhi, DL 110018, India</li>
+                        <li style="margin-top: 0.5rem;"><strong>Email:</strong><br><a href="mailto:support@draftiqplay.com" style="color: var(--primary-green-light);">support@draftiqplay.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Draft IQ Play. All rights reserved.</p>
+                <p class="footer-domain">www.draftiqplay.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" title="Back to top" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
