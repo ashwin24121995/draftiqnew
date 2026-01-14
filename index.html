@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Draft IQ Play - Premium Social Casino Games. Play Slot Machine, Blackjack and more. No real money, 100% free entertainment. 18+ only.">
+    <meta name="keywords" content="social casino, free casino games, slot machine, blackjack, browser games, 18+">
+    <title>Draft IQ Play - Social Casino Gaming Platform | 18+ Only</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.webp">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* Disclaimer Ticker Styles */
+        .disclaimer-ticker {
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: #ffffff;
+            padding: 0.75rem 0;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 2px 8px rgba(220, 38, 38, 0.3);
+        }
+        
+        .ticker-content {
+            display: flex;
+            white-space: nowrap;
+            animation: scroll-left 30s linear infinite;
+        }
+        
+        .ticker-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0 3rem;
+            font-weight: 600;
+            font-size: 0.9375rem;
+        }
+        
+        .ticker-icon {
+            font-size: 1.25rem;
+        }
+        
+        @keyframes scroll-left {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+        
+        .ticker-content:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+<body>
+    <!-- Disclaimer Ticker -->
+    <div class="disclaimer-ticker">
+        <div class="ticker-content">
+            <span class="ticker-item">
+                <span class="ticker-icon">⚠️</span>
+                <span>This Website is only for users 18+ | Social Casino Games - No Real Money | No Winning | No Real Money | Learn, Practice and Enjoy</span>
+            </span>
+            <span class="ticker-item">
+                <span class="ticker-icon">⚠️</span>
+                <span>This Website is only for users 18+ | Social Casino Games - No Real Money | No Winning | No Real Money | Learn, Practice and Enjoy</span>
+            </span>
+            <span class="ticker-item">
+                <span class="ticker-icon">⚠️</span>
+                <span>This Website is only for users 18+ | Social Casino Games - No Real Money | No Winning | No Real Money | Learn, Practice and Enjoy</span>
+            </span>
+            <span class="ticker-item">
+                <span class="ticker-icon">⚠️</span>
+                <span>This Website is only for users 18+ | Social Casino Games - No Real Money | No Winning | No Real Money | Learn, Practice and Enjoy</span>
+            </span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/logo-new.webp" alt="Draft IQ Play Logo" style="height: 67.5px; width: auto;">
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-to-play">How to Play</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to Draft IQ Play</h1>
+                <p class="hero-subtitle">Experience Premium Social Casino Games</p>
+                <p class="hero-description">Play Slot Machine, Blackjack and more directly in your browser. No downloads, no registration, no real money - just pure entertainment!</p>
+                <div class="hero-buttons">
+                    <a href="games.html" class="btn btn-primary btn-large">Explore Games</a>
+                    <a href="#how-to-play" class="btn btn-outline btn-large">How to Play</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Games Section -->
+    <section class="section" id="games">
+        <div class="container">
+            <h2 class="section-title">Featured Games</h2>
+            <p class="section-subtitle">Choose your favorite game and start playing instantly</p>
+            
+            <div class="games-grid">
+                <!-- Slot Machine Card -->
+                <div class="game-card animate-fadeInUp">
+                    <div class="game-card-image">
+                        <img src="images/slot-machine-thumb.webp" alt="Slot Machine Game">
+                        <span class="game-card-badge">Popular</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3 class="game-card-title">Slot Machine</h3>
+                        <p class="game-card-description">Experience the thrill of classic slot machine gameplay with smooth animations and exciting features. Spin the reels and watch the symbols align!</p>
+                        <div class="game-card-features">
+                            <span class="feature-tag">Auto-Spin</span>
+                            <span class="feature-tag">Responsive</span>
+                            <span class="feature-tag">HTML5</span>
+                        </div>
+                        <div class="game-card-actions">
+                            <a href="play-slot-machine.html" class="btn btn-primary">Play Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blackjack Card -->
+                <div class="game-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="game-card-image">
+                        <img src="images/blackjack-thumb.webp" alt="Blackjack Game">
+                        <span class="game-card-badge">Classic</span>
+                    </div>
+                    <div class="game-card-content">
+                        <h3 class="game-card-title">Blackjack</h3>
+                        <p class="game-card-description">Play the timeless card game against the dealer. Strategic gameplay with chip betting system and realistic animations for an authentic casino experience.</p>
+                        <div class="game-card-features">
+                            <span class="feature-tag">Chip Betting</span>
+                            <span class="feature-tag">Touch-Optimized</span>
+                            <span class="feature-tag">HTML5</span>
+                        </div>
+                        <div class="game-card-actions">
+                            <a href="play-blackjack.html" class="btn btn-primary">Play Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="games.html" class="btn btn-secondary btn-large">View All Games</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">Why Choose Draft IQ Play?</h2>
+            <p class="section-subtitle">Discover what makes our platform the best choice for social casino gaming</p>
+            
+            <div class="features-grid">
+                <div class="feature-item animate-scaleIn">
+                    <div class="feature-icon">
+                        <img src="images/feature-browser.webp" alt="Browser-Based Gaming">
+                    </div>
+                    <h3 class="feature-title">100% Browser-Based</h3>
+                    <p class="feature-description">All games run directly in your web browser using modern technology. No downloads, no installations, no hassle - just click and play!
+                </div>
+
+                <div class="feature-item animate-scaleIn" style="animation-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <img src="images/feature-mobile.webp" alt="Mobile-Friendly">
+                    </div>
+                    <h3 class="feature-title">Mobile-Friendly Design</h3>
+                    <p class="feature-description">Enjoy seamless gaming on any device - desktop, tablet, or smartphone. Our responsive design adapts perfectly to your screen size.</p>
+                </div>
+
+                <div class="feature-item animate-scaleIn" style="animation-delay: 0.4s;">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <path d="M60 20C37.9 20 20 37.9 20 60C20 82.1 37.9 100 60 100C82.1 100 100 82.1 100 60C100 37.9 82.1 20 60 20ZM54 75L35 56L40.4 50.6L54 64.2L79.6 38.6L85 44L54 75Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">No Registration Required</h3>
+                    <p class="feature-description">Start playing immediately without creating an account or providing personal information. Your privacy is our priority.</p>
+                </div>
+
+                <div class="feature-item animate-scaleIn" style="animation-delay: 0.6s;">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <path d="M60 25C40.7 25 25 40.7 25 60C25 79.3 40.7 95 60 95C79.3 95 95 79.3 95 60C95 40.7 79.3 25 60 25ZM60 85C46.2 85 35 73.8 35 60C35 46.2 46.2 35 60 35C73.8 35 85 46.2 85 60C85 73.8 73.8 85 60 85Z" fill="#22c55e"/>
+                            <path d="M55 45H65V65H55V45Z" fill="#22c55e"/>
+                            <path d="M55 70H65V75H55V70Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">100% Free to Play</h3>
+                    <p class="feature-description">All games are completely free with no hidden costs, in-app purchases, or subscriptions. Pure entertainment at no cost.</p>
+                </div>
+
+                <div class="feature-item animate-scaleIn" style="animation-delay: 0.8s;">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <path d="M85 35H35C30.6 35 27 38.6 27 43V77C27 81.4 30.6 85 35 85H85C89.4 85 93 81.4 93 77V43C93 38.6 89.4 35 85 35ZM85 77H35V43H85V77Z" fill="#22c55e"/>
+                            <path d="M45 53H75V58H45V53Z" fill="#22c55e"/>
+                            <path d="M45 63H65V68H45V63Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">No Real Money Involved</h3>
+                    <p class="feature-description">Social casino games for entertainment only. No real money, no winnings, no gambling - just practice and enjoy!</p>
+                </div>
+
+                <div class="feature-item animate-scaleIn" style="animation-delay: 1s;">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <path d="M60 25L70 50H95L75 65L82 90L60 75L38 90L45 65L25 50H50L60 25Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">High-Quality Games</h3>
+                    <p class="feature-description">Carefully selected open-source games with smooth gameplay, stunning visuals, and professional design for the best experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Play Section -->
+    <section class="section" id="how-to-play" style="background-color: var(--off-white);">
+        <div class="container">
+            <h2 class="section-title">How to Play</h2>
+            <p class="section-subtitle">Get started in three simple steps</p>
+            
+            <div class="features-grid">
+                <div class="feature-item animate-fadeInUp">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <text x="60" y="75" font-size="48" font-weight="bold" fill="#22c55e" text-anchor="middle">1</text>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Choose Your Game</h3>
+                    <p class="feature-description">Browse our collection of Social Casino Games and select the one you want to play. Each game has detailed information and screenshots.</p>
+                </div>
+
+                <div class="feature-item animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <text x="60" y="75" font-size="48" font-weight="bold" fill="#22c55e" text-anchor="middle">2</text>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Click Play Now</h3>
+                    <p class="feature-description">Simply click the "Play Now" button and the game will load instantly in your browser. No registration or download required!</p>
+                </div>
+
+                <div class="feature-item animate-fadeInUp" style="animation-delay: 0.4s;">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <text x="60" y="75" font-size="48" font-weight="bold" fill="#22c55e" text-anchor="middle">3</text>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Enjoy & Practice</h3>
+                    <p class="feature-description">Start playing immediately! Learn the rules, practice your strategy, and enjoy the gaming experience completely free.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">About Draft IQ Play</h2>
+            <p class="section-subtitle">Your trusted platform for social casino gaming entertainment</p>
+            
+            <div style="max-width: 900px; margin: 0 auto;">
+                <p style="font-size: 1.125rem; line-height: 1.8; color: var(--gray); margin-bottom: 1.5rem; text-align: center;">
+                    Draft IQ Play is a premier social casino gaming platform dedicated to providing high-quality, browser-based entertainment for players aged 18 and above. Our mission is to offer an authentic casino gaming experience without the risks associated with real money gambling.
+                </p>
+                
+                <p style="font-size: 1.125rem; line-height: 1.8; color: var(--gray); margin-bottom: 1.5rem; text-align: center;">
+                    We carefully curate and integrate open-source Social Casino Games that deliver smooth gameplay, stunning visuals, and responsive design across all devices. Whether you are looking to learn casino game strategies, practice your skills, or simply enjoy some entertainment, Draft IQ Play provides a safe and accessible platform.
+                </p>
+                
+                <p style="font-size: 1.125rem; line-height: 1.8; color: var(--gray); margin-bottom: 2rem; text-align: center;">
+                    Our platform is built on the principles of transparency, accessibility, and responsible gaming. We emphasize that all games are for entertainment purposes only, with no real money involved, no winnings to be claimed, and no gambling elements. This ensures a stress-free environment where you can focus purely on the enjoyment of gaming.
+                </p>
+            </div>
+
+            <div class="features-grid" style="margin-top: 3rem;">
+                <div class="feature-item">
+                    <h3 class="feature-title" style="color: var(--primary-green);">Our Vision</h3>
+                    <p class="feature-description">To become the leading platform for social casino gaming, providing accessible, high-quality entertainment that promotes skill development and responsible gaming practices.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3 class="feature-title" style="color: var(--primary-green);">Our Commitment</h3>
+                    <p class="feature-description">We are committed to maintaining a safe, transparent, and enjoyable gaming environment. All our games are free to play, with no hidden costs or deceptive practices.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3 class="feature-title" style="color: var(--primary-green);">Our Community</h3>
+                    <p class="feature-description">We welcome players from around the world to enjoy our platform. Our community values respect, fairness, and the pure enjoyment of gaming as entertainment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="background-color: var(--off-white);">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have questions or need support? We're here to help!</p>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <path d="M85 35H35C30.6 35 27 38.6 27 43V77C27 81.4 30.6 85 35 85H85C89.4 85 93 81.4 93 77V43C93 38.6 89.4 35 85 35ZM85 48L60 63L35 48V43L60 58L85 43V48Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Email Support</h3>
+                    <p class="feature-description">
+                        <a href="mailto:support@draftiqplay.com" style="color: var(--primary-green); font-weight: 600;">support@draftiqplay.com</a>
+                    </p>
+                    <p class="feature-description">We typically respond within 24-48 hours</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <path d="M60 25C40.7 25 25 40.7 25 60C25 79.3 40.7 95 60 95C79.3 95 95 79.3 95 60C95 40.7 79.3 25 60 25ZM60 85C46.2 85 35 73.8 35 60C35 46.2 46.2 35 60 35C73.8 35 85 46.2 85 60C85 73.8 73.8 85 60 85ZM65 45H55V65L72 74L75 69L65 62V45Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Business Hours</h3>
+                    <p class="feature-description">Monday - Friday: 9:00 AM - 6:00 PM IST</p>
+                    <p class="feature-description">Saturday - Sunday: Closed</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="50" fill="#22c55e" opacity="0.1"/>
+                            <path d="M60 25C40.7 25 25 40.7 25 60C25 79.3 40.7 95 60 95C79.3 95 95 79.3 95 60C95 40.7 79.3 25 60 25ZM60 85C46.2 85 35 73.8 35 60C35 46.2 46.2 35 60 35C73.8 35 85 46.2 85 60C85 73.8 73.8 85 60 85ZM70 60L55 70V45L70 55V60Z" fill="#22c55e"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Business Address</h3>
+                    <p class="feature-description">B-11, Shankar Garden<br>Front Porshan Shankar Garden<br>Vikas Puri, New Delhi<br>West Delhi, DL 110018, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Important Disclaimer Box -->
+            <div style="padding: 0.75rem 1rem; background-color: #dc2626; border-radius: 8px; color: #000000; font-weight: 600; text-align: center; margin-bottom: 2rem;">
+                <strong>⚠️ Important:</strong> This platform is for users 18+ only. All games are social casino games with no real money involved. No winnings, no gambling - entertainment only.
+            </div>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="margin-bottom: 1rem;">
+                        <img src="images/logo-new.webp" alt="Draft IQ Play Logo" style="height: 67.5px; width: auto;">
+                    </div>
+                    <h3 style="color: var(--white);">Draft IQ Play</h3>
+                    <p>Your premier destination for Social Casino Games entertainment. Play responsibly, enjoy freely.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-to-play">How to Play</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="pages/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="pages/terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="pages/disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company Information</h4>
+                    <ul class="company-info">
+                        <li><strong>CIN:</strong> U36999DL2018PTC339812</li>
+                        <li><strong>PAN:</strong> AADCL7173R</li>
+                        <li><strong>GST:</strong> 07AADCL7173R1ZR</li>
+                        <li style="margin-top: 0.5rem;"><strong>Address:</strong><br>B-11, Shankar Garden, Vikas Puri<br>New Delhi, DL 110018, India</li>
+                        <li style="margin-top: 0.5rem;"><strong>Email:</strong><br><a href="mailto:support@draftiqplay.com" style="color: var(--primary-green-light);">support@draftiqplay.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Draft IQ Play. All rights reserved.</p>
+                <p class="footer-domain">www.draftiqplay.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" title="Back to top" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play Slot Machine - Draft IQ Play">
+    <title>Slot Machine - Draft IQ Play</title>
+    <link rel="stylesheet" href="https://unpkg.com/bootstrap@5.2.3/dist/css/bootstrap-reboot.min.css"/>
+    <link href="slot-machine-files/main.1924d74bdddd5f06826a.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+        }
+        
+        .game-header {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .game-logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #2ecc71, #00d084);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+        }
+        
+        .back-btn {
+            padding: 0.5rem 1.5rem;
+            background-color: #2ecc71;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .back-btn:hover {
+            background-color: #27ae60;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .game-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+        
+        #slot {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .game-header {
+                padding: 1rem;
+            }
+            
+            .game-logo {
+                font-size: 1.25rem;
+            }
+            
+            .game-container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Game Header -->
+    <div class="game-header">
+        <a href="../index.html" class="game-logo">Draft IQ Play</a>
+        <a href="../index.html" class="back-btn">← Back to Home</a>
+    </div>
+    
+    <!-- Game Container -->
+    <div class="game-container">
+        <div id="slot">
+            <div id="jackpot">Jackpot: <span id="jp">5.555.555</span></div>
+            <div id="reels">
+                <div class="reel"></div>
+                <div class="reel"></div>
+                <div class="reel"></div>
+                <div class="reel"></div>
+                <div class="reel"></div>
+            </div>
+            <div id="controls">
+                <button type="button" id="spin">SPIN</button>
+                <label>
+                    <input type="checkbox" name="autoplay" id="autoplay"/> Autoplay
+                </label>
+            </div>
+        </div>
+    </div>
+    
+    <script src="slot-machine-files/bundle.e7aedf231190c6eb1d1e.js"></script>
+    <script>
+        // Auto-scroll to top on page load
+        window.addEventListener('load', () => {
+            window.scrollTo(0, 0);
+        });
+    </script>
+</body>
+</html>
